@@ -1,4 +1,43 @@
-# STATIC
+# STATIC is now part of Krill
+
+> [!IMPORTANT]
+> **STATIC is no longer developed.** Its radio stations, station map and saved mixes now live on in
+> **[Krill](https://krillfm.cc)** ([GitHub](https://github.com/c77Xa7/krill)). There will be no new versions or
+> fixes here.
+
+**You don't need a server to use Krill.** Krill can also manage your own music library, and only that part needs a
+server. Without one, the Krill apps are what STATIC was: one place for your radio stations and DJ mixes, with new
+releases too. Choose **Go on without a server** when the app opens. There is no account to make, and your stations and
+mixes stay on your device.
+
+| | Without a server | With your own Krill server |
+|---|---|---|
+| Radio stations, on a list, grid or map | Yes | Yes |
+| Saved mixes | Yes | Yes |
+| New releases | Yes | Yes |
+| Your own music library | No | Yes |
+| The same stations and mixes on every device | No | Yes |
+
+### Get Krill
+
+- **Windows and Linux:** download the app from [krillfm.cc](https://krillfm.cc). It is free.
+- **Android, with Android Auto:** coming to Google Play as a paid app. It isn't out yet, so keep using STATIC on your
+  phone until then.
+
+### Bring your stations and mixes along
+
+1. In STATIC, open **Settings → Backup** and export. You get one `.zip` file.
+2. In Krill, open **Settings → Import from STATIC** and choose that file.
+
+Your stations, mixes, genres, moods and styles come along. Without a server, Krill doesn't keep pictures you uploaded
+yourself, only those that come from the web.
+
+The last version of STATIC (v1.5.1) stays on the [Releases](../../releases) page, and the code stays here under the MIT
+licence. The rest of this page describes STATIC as it was.
+
+---
+
+## About STATIC
 
 A side-loadable Android internet radio app for stations you actually
 curate yourself — no built-in directory, no accounts, no cloud sync.
